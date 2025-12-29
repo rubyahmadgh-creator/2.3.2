@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اختيار شكل الألف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<section id="startScreen" class="screen active">
+    <button class="start-btn" id="startBtn">ابدأ 🌈</button>
+</section>
+
+<!-- شاشة اللعبة -->
+<section id="gameScreen" class="screen">
+    <div class="word-box" id="wordBox"></div>
+
+    <div class="choices">
+        <button class="choice" data-letter="ا">ا</button>
+        <button class="choice" data-letter="ى">ى</button>
+    </div>
+
+    <video id="fareedVideo" class="fareed" muted>
+        <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/charecter-faried/main/fareed%20speek%202.mp4">
+    </video>
+</section>
+
+<!-- شاشة النهاية -->
+<section id="finalScreen" class="screen">
+    <video autoplay>
+        <source src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/fareed%20clab.mp4">
+    </video>
+</section>
+
+<!-- الأصوات -->
+<audio id="introSound" src="https://raw.githubusercontent.com/rubyahmadgh-creator/free/main/drow%20Aa.mp3"></audio>
+<audio id="clapSound" src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/clab.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

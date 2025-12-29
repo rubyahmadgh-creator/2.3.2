@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: "Tahoma", sans-serif;
+    background: linear-gradient(#ffd6e0, #fff1a8);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.screen {
+    display: none;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.screen.active {
+    display: flex;
+}
+
+/* زر البداية */
+.start-btn {
+    font-size: 50px;
+    padding: 30px 80px;
+    border-radius: 50px;
+    border: none;
+    background: #ff6f91;
+    color: #fff;
+    cursor: pointer;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: scale(1.1); }
+}
+
+/* صندوق الكلمة */
+.word-box {
+    background: #fff;
+    padding: 40px 90px;
+    font-size: 64px;
+    border-radius: 60px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    margin-bottom: 40px;
+}
+
+/* الاختيارات */
+.choices {
+    display: flex;
+    gap: 30px;
+}
+
+.choice {
+    font-size: 50px;
+    padding: 20px 60px;
+    border-radius: 35px;
+    border: none;
+    cursor: pointer;
+    background: #4dd0e1;
+    color: white;
+}
+
+.choice:hover {
+    background: #26c6da;
+}
+
+/* حالات */
+.correct {
+    background: #b9fbc0 !important;
+}
+
+.wrong {
+    background: #ffadad !important;
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+/* فريد */
+.fareed {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 180px;
+}
+
+/* نجوم */
+.star {
+    position: absolute;
+    font-size: 30px;
+    animation: fly 2s linear forwards;
+}
+
+@keyframes fly {
+    from { bottom: 0; opacity: 1; }
+    to { bottom: 100%; opacity: 0; }
+}
